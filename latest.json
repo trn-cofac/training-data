@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-29T09:07:54.585868",
+    "last_updated": "2026-11-29T17:45:16.798533",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -266,7 +266,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 6265,
+      "steps": 8608,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -486,9 +486,9 @@
           "current_week_hard_days_completed": 0,
           "current_week_hard_days_total": 0,
           "race_proximity": null,
-          "next_week_load": null,
+          "next_week_load": 5.5,
           "plan_coverage_current_week": 0.0,
-          "plan_coverage_next_week": 1.0
+          "plan_coverage_next_week": 7.0
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -521,7 +521,7 @@
     "p_max": 595,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-11-29T09:07:54.584726",
+    "calculation_timestamp": "2026-11-29T17:45:16.797359",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
@@ -1305,7 +1305,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 6265,
+      "steps": 8608,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1329,6 +1329,87 @@
       "workout_summary": null,
       "has_terrain": false,
       "description": ""
+    },
+    {
+      "id": 161992139,
+      "date": "2026-11-30",
+      "name": "Z2 Bisiklet 45 dk",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 32,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "15:00",
+      "description": "Geri d\u00f6n\u00fc\u015f haftas\u0131, 1. g\u00fcn. Sabit ve rahat; nab\u0131z < 140.\n\n- Is\u0131nma 10m 50-65%\n- Z2 30m 65-73%\n- So\u011fuma 5m 45-55%"
+    },
+    {
+      "id": 161992143,
+      "date": "2026-12-01",
+      "name": "Kolay Ko\u015fu 35 dk",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 28,
+      "duration_hours": 0.58,
+      "duration_formatted": "35m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Konu\u015fabilecek tempoda, nab\u0131z < 150 (~7:00\u20137:20/km).\n\n- Kolay ko\u015fu 35m 80-86% LTHR"
+    },
+    {
+      "id": 161992145,
+      "date": "2026-12-02",
+      "name": "(Opsiyonel) Kolay Y\u00fczme 30 dk",
+      "type": "WORKOUT",
+      "sport_type": "Swim",
+      "planned_tss": 30,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Esnek g\u00fcn: yorgunsan dinlen ya da 20 dk mobilite yap. 800\u20131000 m rahat y\u00fczme.\n\n- Kolay y\u00fczme 30m 80-88% Pace"
+    },
+    {
+      "id": 161992146,
+      "date": "2026-12-03",
+      "name": "Bisiklet 60 dk \u2013 3\u00d75 Tempo",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 48,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": "15m @114W | 3\u00d75m @155W / 3m rec | 15m @126W | 6m @92W",
+      "has_terrain": false,
+      "start_time": "15:00",
+      "description": "Haftan\u0131n tek kaliteli seans\u0131. Tempo bloklar\u0131 150\u2013160 W; kontroll\u00fc, nefes nefese de\u011fil.\n\n- Is\u0131nma Z2 15m 55-70%\n- Tempo 1 5m 82-87%\n- Kolay 3m 50-60%\n- Tempo 2 5m 82-87%\n- Kolay 3m 50-60%\n- Tempo 3 5m 82-87%\n- Kolay 3m 50-60%\n- Z2 15m 65-73%\n- So\u011fuma 6m 45-55%"
+    },
+    {
+      "id": 161992150,
+      "date": "2026-12-05",
+      "name": "Uzun Z2 Bisiklet 80 dk",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 64,
+      "duration_hours": 1.33,
+      "duration_formatted": "1h20m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "start_time": "15:00",
+      "description": "75\u201390 dk aras\u0131 esnek. 125\u2013138 W sabit; d\u0131\u015far\u0131daysan yoku\u015flarda 165 W'\u0131 ge\u00e7me. Saatte ~40\u201360 g karbonhidrat al.\n\n- Is\u0131nma 10m 50-65%\n- Z2 1h5m 68-75%\n- So\u011fuma 5m 45-55%"
+    },
+    {
+      "id": 161992152,
+      "date": "2026-12-06",
+      "name": "Kolay Ko\u015fu 40 dk + 4 Stride",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 38,
+      "duration_hours": 0.76,
+      "duration_formatted": "45m20s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "D\u00fcnk\u00fc uzun s\u00fcr\u00fc\u015f\u00fcn ard\u0131ndan kolay ko\u015fu; nab\u0131z < 152. Stride'lar h\u0131zl\u0131 ama gev\u015fek, sprint de\u011fil.\n\n- Kolay ko\u015fu 40m 80-87% LTHR\n- Stride 1 20s 105-112% Pace\n- Y\u00fcr\u00fcy\u00fc\u015f 1m 60-80% LTHR\n- Stride 2 20s 105-112% Pace\n- Y\u00fcr\u00fcy\u00fc\u015f 1m 60-80% LTHR\n- Stride 3 20s 105-112% Pace\n- Y\u00fcr\u00fcy\u00fc\u015f 1m 60-80% LTHR\n- Stride 4 20s 105-112% Pace\n- Y\u00fcr\u00fcy\u00fc\u015f 1m 60-80% LTHR"
     },
     {
       "id": 138010400,
@@ -1397,12 +1478,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 0,
-    "success": 0,
+    "attempted": 6,
+    "success": 1,
     "patternA": 0,
-    "patternB": 0,
+    "patternB": 1,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 0
+    "bail_no_match": 5
   },
   "weekly_summary": {
     "total_training_hours": 1.75,
