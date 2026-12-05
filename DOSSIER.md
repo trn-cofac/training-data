@@ -1,4 +1,4 @@
-Last Updated: 2026-12-05 12:01:11
+Last Updated: 2026-12-05 20:24:29
 # Sporcu Dosyası: Emre
 ## Fizyoloji ve Bölgeler
 - **Boy/Kilo:** 171 cm / 69 kg
