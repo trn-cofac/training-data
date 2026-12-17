@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:36:36.252657",
+  "generated_at": "2026-12-17T21:29:49.708547",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -135,6 +135,27 @@
           "max_hr": 163,
           "avg_cadence": 79.625,
           "zone": 3
+        }
+      ]
+    },
+    {
+      "activity_id": "i224157498",
+      "date": "2026-12-17",
+      "type": "VirtualRide",
+      "name": "MyWhoosh - Easy Does It",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1708,
+          "avg_power": 105,
+          "max_power": 135,
+          "avg_hr": 140,
+          "max_hr": 159,
+          "avg_cadence": 41.75,
+          "zone": 2,
+          "training_load": 16.345463,
+          "decoupling": 11.253044
         }
       ]
     }
