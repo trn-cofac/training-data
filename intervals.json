@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:26:22.273554",
+  "generated_at": "2026-12-20T06:49:16.730154",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -156,6 +156,27 @@
           "zone": 2,
           "training_load": 16.345463,
           "decoupling": 11.253044
+        }
+      ]
+    },
+    {
+      "activity_id": "i225175241",
+      "date": "2026-12-20",
+      "type": "VirtualRide",
+      "name": "MyWhoosh - Finding Your Flow",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2259,
+          "avg_power": 106,
+          "max_power": 148,
+          "avg_hr": 136,
+          "max_hr": 154,
+          "avg_cadence": 64.03674,
+          "zone": 2,
+          "training_load": 22.020699,
+          "decoupling": -4.984028
         }
       ]
     }
