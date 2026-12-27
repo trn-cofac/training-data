@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:37:34.139327",
+  "generated_at": "2026-12-27T12:05:06.054419",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -298,6 +298,46 @@
           "duration_secs": 18,
           "avg_hr": 136,
           "max_hr": 142,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i228273039",
+      "date": "2026-12-27",
+      "type": "Run",
+      "name": "Nil\u00fcfer Ko\u015fu",
+      "interval_summary": [
+        "1x 9m 137bpm",
+        "1x 7m35s 137bpm",
+        "1x 7m3s 116bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "540s@137bpm77rpm",
+          "duration_secs": 540,
+          "avg_hr": 137,
+          "max_hr": 155,
+          "avg_cadence": 76.752785,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "455s@137bpm77rpm",
+          "duration_secs": 455,
+          "avg_hr": 137,
+          "max_hr": 148,
+          "avg_cadence": 77.35165,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "423s@116bpm61rpm",
+          "duration_secs": 423,
+          "avg_hr": 116,
+          "max_hr": 139,
+          "avg_cadence": 60.685577,
           "zone": 1
         }
       ]
